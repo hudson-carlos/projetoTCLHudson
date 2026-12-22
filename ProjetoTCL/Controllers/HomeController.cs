@@ -1,14 +1,24 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using ProjetoTCL.Data;
 using ProjetoTCL.Models;
 
 namespace ProjetoTCL.Controllers;
 
 public class HomeController : Controller
 {
-    public IActionResult Index()
+    private readonly AppDbContextModel _context;
+
+    public HomeController(AppDbContextModel context)
     {
-        return View();
+        _context = context;
+    }
+
+    public async Task<IActionResult> Index()
+    {
+        var tarefas = await _context.Tarefas.ToListAsync();
+        return View(tarefas);
     }
 
     public IActionResult Privacy()
