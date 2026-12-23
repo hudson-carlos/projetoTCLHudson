@@ -33,7 +33,7 @@ Bootstrap (para estilização)
 1. Clonar o repositório
 </h1>
 
-git clone https://github.com/seu-repositorio.git
+git clone git@github.com:hudson-carlos/projetoTCLHudson.git
 cd MeuProjeto
 cd ProjetoTCL
 
@@ -85,7 +85,7 @@ http://localhost:7274  ou  http://localhost:5172
         Create.cshtml     → Cadastro
 
         Edit.cshtml       → Edição
-        
+
         Delete.cshtml     → Exclusão
 
 /appsettings.json         → Configuração do SQLite
