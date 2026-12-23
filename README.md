@@ -33,8 +33,10 @@ Bootstrap (para estilização)
 1. Clonar o repositório
 </h1>
 
-git clone git@github.com:hudson-carlos/projetoTCLHudson.git
+git clone   git@github.com:hudson-carlos/projetoTCLHudson.git
+
 cd MeuProjeto
+
 cd ProjetoTCL
 
 
