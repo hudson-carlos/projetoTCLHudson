@@ -77,10 +77,15 @@ http://localhost:7274  ou  http://localhost:5172
     AppDbContext.cs       → Configuração do EF Core
 
 /Views
+
     /Home
+
         Index.cshtml      → Listagem e filtro de tarefas
+
         Create.cshtml     → Cadastro
+
         Edit.cshtml       → Edição
+        
         Delete.cshtml     → Exclusão
 
 /appsettings.json         → Configuração do SQLite
