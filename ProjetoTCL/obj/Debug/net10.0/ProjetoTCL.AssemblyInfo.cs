@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProjetoTCL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fdbb8355f40146f1707671eb1e8a4488d5cbe58f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6f2535956f4fbcbc680ee43d4e29b221bdce7f49")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProjetoTCL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProjetoTCL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
