@@ -1,0 +1,37 @@
+@model ProjetoTCL.Models.TarefaModel
+
+@{
+    ViewData["Title"] = "Editar Tarefa";
+}
+
+<div class="container mt-4">
+    <h2>Editar Tarefa</h2>
+    <hr />
+
+    <form asp-controller="Tarefa" asp-action="Edit" method="post">
+        <input type="hidden" asp-for="Id" />
+        <input type="hidden" asp-for="DataCriacao" />
+
+        <div class="mb-3">
+            <label asp-for="Titulo" class="form-label">Título</label>
+            <input asp-for="Titulo" class="form-control" required />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Descricao" class="form-label">Descrição</label>
+            <textarea asp-for="Descricao" class="form-control" rows="3"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Status" class="form-label">Status</label>
+            <select asp-for="Status" class="form-select">
+                <option value="Pendente">Pendente</option>
+                <option value="Em Andamento">Em Andamento</option>
+                <option value="Concluída">Concluída</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Salvar</button>
+        <a asp-controller="Tarefa" asp-action="Index" class="btn btn-secondary">Cancelar</a>
+    </form>
+</div>

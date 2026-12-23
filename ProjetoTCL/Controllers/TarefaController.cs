@@ -62,7 +62,7 @@ namespace ProjetoTCL.Controllers
             if (tarefa == null)
                 return NotFound();
 
-            return View(tarefa);
+            return View("~/Views/Home/Edit.cshtml", tarefa);
         }
 
         // EDITAR (POST)

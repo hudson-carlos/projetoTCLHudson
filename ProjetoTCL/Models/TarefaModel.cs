@@ -1,5 +1,3 @@
-using System;
-
 namespace ProjetoTCL.Models
 {
     public class TarefaModel
@@ -12,13 +10,6 @@ namespace ProjetoTCL.Models
 
         public DateTime DataCriacao { get; set; } = DateTime.Now;
 
-        public StatusTarefaModel Status { get; set; } = StatusTarefaModel.Pendente;
-    }
-
-    public enum StatusTarefaModel
-    {
-        Pendente,
-        EmAndamento,
-        Concluida
+        public string Status { get; set; } = "Pendente";
     }
 }
