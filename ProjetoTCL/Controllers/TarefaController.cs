@@ -13,12 +13,13 @@ namespace ProjetoTCL.Controllers
         {
             _context = context;
         }
+    
 
         // LISTAR
         public async Task<IActionResult> Index()
         {
             var tarefas = await _context.Tarefas.ToListAsync();
-            return View(tarefas);
+            return View("~/Views/Home/Index.cshtml", tarefas);
         }
 
         // DETALHES
@@ -35,7 +36,7 @@ namespace ProjetoTCL.Controllers
         // CRIAR (GET)
         public IActionResult Create()
         {
-            return View();
+            return View("~/Views/Home/Create.cshtml");
         }
 
         // CRIAR (POST)
@@ -50,7 +51,7 @@ namespace ProjetoTCL.Controllers
                 return RedirectToAction(nameof(Index));
             }
 
-            return View(tarefa);
+            return View("~/Views/Home/Create.cshtml", tarefa);
         }
 
         // EDITAR (GET)
