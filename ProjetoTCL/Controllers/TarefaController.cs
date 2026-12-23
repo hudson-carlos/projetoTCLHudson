@@ -91,7 +91,7 @@ namespace ProjetoTCL.Controllers
             if (tarefa == null)
                 return NotFound();
 
-            return View(tarefa);
+            return View("~/Views/Home/Delete.cshtml", tarefa);
         }
 
         // DELETAR (POST)

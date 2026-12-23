@@ -33,7 +33,7 @@
                 <td>
                     <a asp-action="Details" asp-route-id="@tarefa.Id" class="btn btn-info btn-sm">Detalhes</a>
                     <a asp-action="Edit" asp-route-id="@tarefa.Id" class="btn btn-warning btn-sm">Editar</a>
-                    <a asp-action="Delete" asp-route-id="@tarefa.Id" class="btn btn-danger btn-sm">Excluir</a>
+                    <a asp-controller="Tarefa" asp-action="Delete" asp-route-id="@tarefa.Id" class="btn btn-danger btn-sm">Excluir</a>
                 </td>
             </tr>
         }
