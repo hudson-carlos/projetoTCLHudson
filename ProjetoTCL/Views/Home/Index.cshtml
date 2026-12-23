@@ -6,6 +6,16 @@
 
 <h2>Lista de Tarefas</h2>
 
+<form asp-controller="Tarefa" asp-action="Index" method="get" class="mb-3 d-flex gap-2">
+    <input type="text"
+           name="search"
+           value="@ViewContext.HttpContext.Request.Query["search"]"
+           class="form-control"
+           placeholder="Buscar tarefa..." />
+
+    <button type="submit" class="btn btn-primary">Buscar</button>
+</form>
+
 <p>
     <a asp-controller="Tarefa" asp-action="Create" class="btn btn-primary">Nova Tarefa</a>
 

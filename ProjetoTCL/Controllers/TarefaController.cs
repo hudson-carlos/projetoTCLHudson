@@ -16,11 +16,25 @@ namespace ProjetoTCL.Controllers
     
 
         // LISTAR
-        public async Task<IActionResult> Index()
-        {
-            var tarefas = await _context.Tarefas.ToListAsync();
-            return View("~/Views/Home/Index.cshtml", tarefas);
-        }
+        public async Task<IActionResult> Index(string search)
+{
+    var query = _context.Tarefas.AsQueryable();
+
+    if (!string.IsNullOrEmpty(search))
+    {
+        search = search.ToLower();
+        query = query.Where(t =>
+            (t.Titulo ?? "").ToLower().Contains(search) ||
+            (t.Descricao ?? "").ToLower().Contains(search) ||
+            (t.Status ?? "").ToLower().Contains(search)
+        );
+    }
+
+        var tarefas = await query.ToListAsync();
+
+    return View("~/Views/Home/Index.cshtml", tarefas);
+    }
+
 
         // DETALHES
         public async Task<IActionResult> Details(int id)
